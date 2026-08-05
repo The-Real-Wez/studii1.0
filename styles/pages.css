@@ -294,7 +294,7 @@
   font-size: var(--font-size-sm);
   color: var(--color-text-muted);
 }
-/* ---------- Dashboard Page ---------- */
+/*  Dashboard Page  */
 .dashboard-grid {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
@@ -385,7 +385,7 @@
   margin-top: 6px;
   flex-shrink: 0;
 }
-/* ---------- Task Manager Page ---------- */
+/*  Task Manager Page  */
 .task-toolbar {
   display: flex;
   align-items: center;
@@ -401,7 +401,7 @@
   gap: var(--space-3);
 }
 
-/* ---------- Analytics Page ---------- */
+/*  Analytics Page  */
 .analytics-stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -416,7 +416,7 @@
 }
 
 
-/* ---------- Profile Page ---------- */
+/*  Profile Page  */
 .profile-header {
   display: flex;
   align-items: center;
