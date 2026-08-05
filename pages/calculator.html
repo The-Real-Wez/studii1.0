@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Calculator — Quick calculations for your study sessions."
+    />
+    <title>Calculator — Stud-i</title>
+    <link rel="stylesheet" href="../styles/reset.css" />
+    <link rel="stylesheet" href="../styles/fonts.css" />
+    <link rel="stylesheet" href="../styles/variables.css" />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/layout.css" />
+    <link rel="stylesheet" href="../styles/components.css" />
+    <link rel="stylesheet" href="../styles/utilities.css" />
+    <link rel="stylesheet" href="../styles/pages.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
+  </head>
+  <body>
+    <div class="app-layout">
+      <aside class="app-sidebar" id="app-sidebar">
+        <div class="sidebar-logo">
+          <a href="dashboard.html" class="logo"
+            >Stud<span class="logo-accent">i</span></a
+          >
+        </div>
+        <nav class="sidebar-nav" aria-label="Application navigation">
+          <ul class="sidebar-nav-list">
+            <li class="sidebar-nav-item">
+              <a href="dashboard.html"
+                ><span class="sidebar-nav-icon">🏠</span> Dashboard</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="task.html"
+                ><span class="sidebar-nav-icon">📋</span> Tasks</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="calendar.html"
+                ><span class="sidebar-nav-icon">📅</span> Calendar</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="schedule.html"
+                ><span class="sidebar-nav-icon">🗓️</span> Schedule</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="notes.html"
+                ><span class="sidebar-nav-icon">📝</span> Notes</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="calculator.html" class="active"
+                ><span class="sidebar-nav-icon">🔢</span> Calculator</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="pomodoro.html"
+                ><span class="sidebar-nav-icon">⏱️</span> Pomodoro</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="stud-ai.html"
+                ><span class="sidebar-nav-icon">🤖</span> Stud-AI</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="analytics.html"
+                ><span class="sidebar-nav-icon">📊</span> Analytics</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="settings.html"
+                ><span class="sidebar-nav-icon">⚙️</span> Settings</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="profile.html"
+                ><span class="sidebar-nav-icon">👤</span> Profile</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="sidebar-footer">
+          <a
+            href="login.html"
+            class="btn btn-ghost btn-block btn-sm"
+            id="logout-button"
+            >Log Out</a
+          >
+        </div>
+      </aside>
+      <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+      <div class="app-main">
+        <header class="app-topbar">
+          <button
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Open menu"
+          >
+            ☰
+          </button>
+          <div class="flex-1"></div>
+          <div class="flex gap-3">
+            <button
+              class="btn btn-ghost btn-icon"
+              id="notification-bell"
+              aria-label="Notifications"
+            >
+              🔔
+            </button>
+            <a
+              href="profile.html"
+              class="btn btn-ghost btn-icon"
+              aria-label="Profile"
+              >👤</a
+            >
+          </div>
+        </header>
+
+        <main class="app-content">
+          <div class="page-header">
+            <h1>Calculator</h1>
+            <p>A simple calculator always ready during your study sessions.</p>
+          </div>
+
+          <div class="calculator" id="calculator">
+            <div class="calculator-display" id="calculator-display">0</div>
+            <div class="calculator-buttons">
+              <button
+                class="calculator-btn calculator-btn-clear"
+                id="calc-clear"
+              >
+                C
+              </button>
+              <button
+                class="calculator-btn calculator-btn-operator"
+                id="calc-percent"
+              >
+                %
+              </button>
+              <button
+                class="calculator-btn calculator-btn-operator"
+                id="calc-divide"
+              >
+                ÷
+              </button>
+              <button
+                class="calculator-btn calculator-btn-operator"
+                id="calc-multiply"
+              >
+                ×
+              </button>
+
+              <button class="calculator-btn" id="calc-7">7</button>
+              <button class="calculator-btn" id="calc-8">8</button>
+              <button class="calculator-btn" id="calc-9">9</button>
+              <button
+                class="calculator-btn calculator-btn-operator"
+                id="calc-subtract"
+              >
+                −
+              </button>
+
+              <button class="calculator-btn" id="calc-4">4</button>
+              <button class="calculator-btn" id="calc-5">5</button>
+              <button class="calculator-btn" id="calc-6">6</button>
+              <button
+                class="calculator-btn calculator-btn-operator"
+                id="calc-add"
+              >
+                +
+              </button>
+
+              <button class="calculator-btn" id="calc-1">1</button>
+              <button class="calculator-btn" id="calc-2">2</button>
+              <button class="calculator-btn" id="calc-3">3</button>
+              <button
+                class="calculator-btn calculator-btn-equals"
+                id="calc-equals"
+                style="grid-row: span 2"
+              >
+                =
+              </button>
+
+              <button class="calculator-btn calculator-btn-zero" id="calc-0">
+                0
+              </button>
+              <button class="calculator-btn" id="calc-decimal">.</button>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="../scripts/utilities.js"></script>
+    <script src="../scripts/authentication/authenticationManager.js"></script>
+    <script src="../scripts/settings/themeManager.js"></script>
+    <script src="../scripts/app.js"></script>
+  </body>
+</html>

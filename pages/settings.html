@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Settings — Customize your Stud-i experience."
+    />
+    <title>Settings — Stud-i</title>
+    <link rel="stylesheet" href="../styles/reset.css" />
+    <link rel="stylesheet" href="../styles/fonts.css" />
+    <link rel="stylesheet" href="../styles/variables.css" />
+    <link rel="stylesheet" href="../styles/global.css" />
+    <link rel="stylesheet" href="../styles/layout.css" />
+    <link rel="stylesheet" href="../styles/components.css" />
+    <link rel="stylesheet" href="../styles/utilities.css" />
+    <link rel="stylesheet" href="../styles/pages.css" />
+    <link rel="stylesheet" href="../styles/responsive.css" />
+  </head>
+  <body>
+    <div class="app-layout">
+      <aside class="app-sidebar" id="app-sidebar">
+        <div class="sidebar-logo">
+          <a href="dashboard.html" class="logo"
+            >Stud<span class="logo-accent">i</span></a
+          >
+        </div>
+        <nav class="sidebar-nav" aria-label="Application navigation">
+          <ul class="sidebar-nav-list">
+            <li class="sidebar-nav-item">
+              <a href="dashboard.html"
+                ><span class="sidebar-nav-icon">🏠</span> Dashboard</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="task.html"
+                ><span class="sidebar-nav-icon">📋</span> Tasks</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="calendar.html"
+                ><span class="sidebar-nav-icon">📅</span> Calendar</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="schedule.html"
+                ><span class="sidebar-nav-icon">🗓️</span> Schedule</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="notes.html"
+                ><span class="sidebar-nav-icon">📝</span> Notes</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="calculator.html"
+                ><span class="sidebar-nav-icon">🔢</span> Calculator</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="pomodoro.html"
+                ><span class="sidebar-nav-icon">⏱️</span> Pomodoro</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="stud-ai.html"
+                ><span class="sidebar-nav-icon">🤖</span> Stud-AI</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="analytics.html"
+                ><span class="sidebar-nav-icon">📊</span> Analytics</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="settings.html" class="active"
+                ><span class="sidebar-nav-icon">⚙️</span> Settings</a
+              >
+            </li>
+            <li class="sidebar-nav-item">
+              <a href="profile.html"
+                ><span class="sidebar-nav-icon">👤</span> Profile</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="sidebar-footer">
+          <a
+            href="login.html"
+            class="btn btn-ghost btn-block btn-sm"
+            id="logout-button"
+            >Log Out</a
+          >
+        </div>
+      </aside>
+      <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+      <div class="app-main">
+        <header class="app-topbar">
+          <button
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Open menu"
+          >
+            ☰
+          </button>
+          <div class="flex-1"></div>
+          <div class="flex gap-3">
+            <button
+              class="btn btn-ghost btn-icon"
+              id="notification-bell"
+              aria-label="Notifications"
+            >
+              🔔
+            </button>
+            <a
+              href="profile.html"
+              class="btn btn-ghost btn-icon"
+              aria-label="Profile"
+              >👤</a
+            >
+          </div>
+        </header>
+
+        <main class="app-content">
+          <div class="page-header">
+            <h1>Settings</h1>
+            <p>Customize your Stud-i experience.</p>
+          </div>
+
+          <div class="card" style="max-width: 640px">
+            <!-- Theme -->
+            <div class="settings-section">
+              <h2 class="settings-section-title">Theme</h2>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Appearance</div>
+                  <div class="settings-item-desc">
+                    Switch between Light and Dark mode
+                  </div>
+                </div>
+                <button
+                  class="theme-toggle"
+                  id="theme-toggle-button"
+                  aria-label="Toggle theme"
+                >
+                  <span class="theme-toggle-knob"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Notifications -->
+            <div class="settings-section">
+              <h2 class="settings-section-title">Notifications</h2>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Browser Notifications</div>
+                  <div class="settings-item-desc">
+                    Receive alerts for deadlines and Pomodoro sessions
+                  </div>
+                </div>
+                <button
+                  class="theme-toggle"
+                  id="notification-toggle-button"
+                  aria-label="Toggle notifications"
+                >
+                  <span class="theme-toggle-knob"></span>
+                </button>
+              </div>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Deadline Reminders</div>
+                  <div class="settings-item-desc">
+                    Get notified 24 hours before a task is due
+                  </div>
+                </div>
+                <button
+                  class="theme-toggle"
+                  id="deadline-reminder-toggle"
+                  aria-label="Toggle deadline reminders"
+                >
+                  <span class="theme-toggle-knob"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Study Schedule -->
+            <div class="settings-section">
+              <h2 class="settings-section-title">Study Schedule</h2>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Session Reminders</div>
+                  <div class="settings-item-desc">
+                    Notify me when a scheduled study session starts
+                  </div>
+                </div>
+                <button
+                  class="theme-toggle"
+                  id="schedule-reminder-toggle"
+                  aria-label="Toggle schedule reminders"
+                >
+                  <span class="theme-toggle-knob"></span>
+                </button>
+              </div>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Default City</div>
+                  <div class="settings-item-desc">
+                    Used for light-availability estimates
+                  </div>
+                </div>
+                <select
+                  id="default-city-select"
+                  style="width: auto; min-width: 140px"
+                >
+                  <option value="yaounde">Yaoundé</option>
+                  <option value="douala">Douala</option>
+                  <option value="bafoussam">Bafoussam</option>
+                  <option value="bamenda">Bamenda</option>
+                  <option value="garoua">Garoua</option>
+                  <option value="maroua">Maroua</option>
+                  <option value="ngaoundere">Ngaoundéré</option>
+                </select>
+              </div>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Low Light Warnings</div>
+                  <div class="settings-item-desc">
+                    Highlight sessions when light estimate is below 40%
+                  </div>
+                </div>
+                <button
+                  class="theme-toggle"
+                  id="low-light-warning-toggle"
+                  aria-label="Toggle low light warnings"
+                >
+                  <span class="theme-toggle-knob"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Account Preferences -->
+            <div class="settings-section">
+              <h2 class="settings-section-title">Account Preferences</h2>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Email</div>
+                  <div class="settings-item-desc">student@university.edu</div>
+                </div>
+                <button
+                  class="btn btn-secondary btn-sm"
+                  id="change-email-button"
+                >
+                  Change
+                </button>
+              </div>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Password</div>
+                  <div class="settings-item-desc">Last changed 30 days ago</div>
+                </div>
+                <button
+                  class="btn btn-secondary btn-sm"
+                  id="change-password-button"
+                >
+                  Change
+                </button>
+              </div>
+            </div>
+
+            <!-- Appearance -->
+            <div class="settings-section">
+              <h2 class="settings-section-title">Appearance</h2>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Compact Mode</div>
+                  <div class="settings-item-desc">
+                    Reduce spacing for denser layouts
+                  </div>
+                </div>
+                <button
+                  class="theme-toggle"
+                  id="compact-mode-toggle"
+                  aria-label="Toggle compact mode"
+                >
+                  <span class="theme-toggle-knob"></span>
+                </button>
+              </div>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Sidebar Default</div>
+                  <div class="settings-item-desc">
+                    Keep sidebar expanded on desktop
+                  </div>
+                </div>
+                <button
+                  class="theme-toggle"
+                  id="sidebar-default-toggle"
+                  aria-label="Toggle sidebar default"
+                >
+                  <span class="theme-toggle-knob"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Privacy -->
+            <div class="settings-section">
+              <h2 class="settings-section-title">Privacy</h2>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Data Storage</div>
+                  <div class="settings-item-desc">
+                    Your data is stored locally in the browser
+                  </div>
+                </div>
+                <button class="btn btn-secondary btn-sm" id="clear-data-button">
+                  Clear Data
+                </button>
+              </div>
+              <div class="settings-item">
+                <div>
+                  <div class="settings-item-label">Analytics Sharing</div>
+                  <div class="settings-item-desc">
+                    Help improve Stud-i with anonymous usage data
+                  </div>
+                </div>
+                <button
+                  class="theme-toggle"
+                  id="analytics-sharing-toggle"
+                  aria-label="Toggle analytics sharing"
+                >
+                  <span class="theme-toggle-knob"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="../scripts/utilities.js"></script>
+    <script src="../scripts/settings/themeManager.js"></script>
+    <script src="../scripts/app.js"></script>
+  </body>
+</html>
